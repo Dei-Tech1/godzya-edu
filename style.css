@@ -1,1 +1,380 @@
 
+:root {
+    --bg: #071321;
+    --surface: #0e2033;
+    --light: #142b40;
+    --cyan: #38d9ef;
+    --white: #f4f8fc;
+    --muted: #94aabd;
+    --border: #243c51;
+    --green: #43d9a3;
+    --gold: #ffc477;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+h1 span, h2 span, .cyan {
+    color: var(--cyan);
+}
+
+p, .muted {
+    color: var(--muted);
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    padding: 11px 18px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--light);
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover,
+button.active,
+button.primary {
+    background: var(--cyan);
+    color: var(--bg);
+    border-color: var(--cyan);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 4%;
+    background: #0b1929;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.brand p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.role-switch {
+    display: flex;
+    gap: 10px;
+}
+
+.demo-banner {
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 12px;
+    background: #103341;
+    color: var(--cyan);
+}
+
+.app-layout {
+    display: grid;
+    grid-template-columns: 245px minmax(0, 1fr);
+    min-height: 80vh;
+}
+
+.sidebar {
+    background: #0b1929;
+    padding: 28px 18px;
+    border-right: 1px solid var(--border);
+}
+
+.school-profile {
+    text-align: center;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.school-avatar {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 15px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg,
+        #38d9ef, #147a99);
+    color: #071321;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.school-profile h3 {
+    font-size: 17px;
+}
+
+.school-profile p {
+    font-size: 12px;
+}
+
+#navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+#navigation button {
+    text-align: left;
+    width: 100%;
+}
+
+.sidebar-footer {
+    margin-top: 45px;
+    padding: 18px 5px;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.sidebar-footer strong {
+    color: var(--cyan);
+}
+
+.main-content {
+    padding: 35px;
+    min-width: 0;
+}
+
+.welcome {
+    margin-bottom: 28px;
+}
+
+.welcome h2 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 10px 0;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.stat, .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 29px;
+    margin-top: 10px;
+    color: var(--cyan);
+}
+
+.panel {
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.panel h2, .panel h3 {
+    margin-bottom: 18px;
+}
+
+.panel button {
+    margin-top: 8px;
+}
+
+table {
+    width: 100%;
+    min-width: 450px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.pill {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #123d36;
+    color: var(--green);
+    font-size: 12px;
+}
+
+.pill.due {
+    background: #423321;
+    color: var(--gold);
+}
+
+.progress {
+    height: 10px;
+    background: var(--light);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: var(--cyan);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.notice {
+    background: var(--bg);
+    border-left: 3px solid var(--cyan);
+    padding: 16px;
+    margin: 15px 0;
+    border-radius: 6px;
+}
+
+.field {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--white);
+}
+
+textarea.field {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.parent-view {
+    max-width: 650px;
+    margin: auto;
+}
+
+dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(420px, 90%);
+    padding: 28px;
+    background: var(--surface);
+    color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+dialog p {
+    margin: 14px 0;
+}
+
+dialog button {
+    margin-top: 12px;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+}
+
+.footer button {
+    margin-top: 12px;
+    font-size: 11px;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 12px;
+    }
+
+    .role-switch {
+        width: 100%;
+    }
+
+    .role-switch button {
+        flex: 1;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .app-layout {
+        display: block;
+    }
+
+    .sidebar {
+        padding: 12px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .school-profile,
+    .sidebar-footer {
+        display: none;
+    }
+
+    #navigation {
+        flex-direction: row;
+        overflow-x: auto;
+        margin: 0;
+    }
+
+    #navigation button {
+        width: auto;
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .stat, .panel {
+        padding: 16px;
+    }
+
+    .stat strong {
+        font-size: 23px;
+    }
+}
