@@ -1,1 +1,89 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>GODZYA EDU | Education Management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="brand">
+        <h1>GODZYA <span>EDU</span></h1>
+        <p>A GODZYA GROUP Solution</p>
+    </div>
+
+    <div class="role-switch">
+        <button id="schoolBtn" class="active"
+            onclick="switchRole('school')">
+            School Dashboard
+        </button>
+
+        <button id="parentBtn"
+            onclick="switchRole('parent')">
+            Parent Portal
+        </button>
+    </div>
+</header>
+
+<div class="demo-banner">
+    Interactive Demo — Fictional data only.
+    No real payments.
+</div>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+
+        <div class="school-profile">
+            <div class="school-avatar">LS</div>
+            <h3>Little Stars Crèche</h3>
+            <p>Education Management</p>
+        </div>
+
+        <nav id="navigation"></nav>
+
+        <div class="sidebar-footer">
+            <p>Powered by</p>
+            <strong>GODZYA GROUP</strong>
+            <p>We Build. You Grow.</p>
+        </div>
+
+    </aside>
+
+    <main id="app" class="main-content">
+
+        <section class="welcome">
+            <p>EDUCATION MANAGEMENT PLATFORM</p>
+            <h2>Welcome to <span>GODZYA EDU</span></h2>
+            <p>Connecting schools, parents and education.</p>
+        </section>
+
+    </main>
+
+</div>
+
+<dialog id="modal">
+    <div id="modalBody"></div>
+
+    <button onclick="closeModal()">
+        Close
+    </button>
+</dialog>
+
+<footer class="footer">
+    <p>© 2026 GODZYA GROUP</p>
+    <p>GODZYA EDU — Interactive Preview</p>
+
+    <button onclick="resetDemo()">
+        Reset Demo
+    </button>
+</footer>
+
+</body>
+</html>
